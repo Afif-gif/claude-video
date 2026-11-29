@@ -72,9 +72,6 @@ bar = 96
 add(s0, s1, "Shape", f"{{\\pos(0,0)\\1c&H000000&\\move(0,{-bar},0,0,0,350)\\t({int((s1-s0)*1000)-350},{int((s1-s0)*1000)},\\fscy0)\\p1}}{rect(0,0,W,bar)}", layer=8)
 add(s0, s1, "Shape", f"{{\\pos(0,{H-bar})\\1c&H000000&\\move(0,{H},0,{H-bar},0,350)\\fad(0,300)\\p1}}{rect(0,0,W,bar)}", layer=8)
 add(s0 + 0.3, s1 - 0.3, "Tag", f"{{\\pos(44,{bar+34})\\fad(250,250)\\1c{GOLD}}}●  SLOW MOTION  ·  0.45×")
-shade_top(s0 + 0.5, s1 - 0.1, h=560, alpha="70")
-add(s0 + 0.7, s1 - 0.2, "Script", f"{{\\an5\\pos(360,300)\\fad(400,300)}}sentuhan terakhir")
-pop(s0 + 1.0, s1 - 0.2, "Big", "TABURAN CRUMBLE", 360, 395, extra="\\fs86")
 # twinkles around the board while the crumbs land
 random.seed(7)
 for k in range(14):
