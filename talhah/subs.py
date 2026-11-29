@@ -116,7 +116,7 @@ SUBS = [
     (16.60, 18.10, "Nak share semua, kan?"),
     (19.40, 20.30, f"{{\\1c{GOLD}}}Mestilah!"),
 ]
-for a, b, txt in SUBS:
+for a, b, txt in ([] if True else SUBS):  # background voices removed -> no dialogue subs
     t0, t1 = src2out(a), src2out(b)
     add(t0, t1, "Sub", f"{{\\fad(90,110)\\move(360,{H-170},360,{H-175},0,140)\\an2}}{txt}")
 
