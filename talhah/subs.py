@@ -86,23 +86,25 @@ for k in range(14):
 flash(s1, 0.14, "70")
 
 # ---------------- TOUR: flavour roll ----------------
-FLAV = [  # (src in, src out, name)
-    (11.8, 12.75, "ZOROVA SABLÉ"),
-    (12.85, 13.95, "GOLDEN BLOOM ANANAS"),
+FLAV = [  # (src in, src out, name) — names per official Raya 2027 poster
+    (11.8, 12.5, "KOROVA SABLÉ"),
+    (12.5, 13.2, "ESPRESSO HAZEL CREAM CROWN"),
+    (13.2, 14.0, "GOLDEN BLOOM ANANAS"),
     (14.0, 15.0, "MIDNIGHT ALMOND BERRY"),
-    (15.05, 16.6, "STRAWBERRY MATCHA DREAM"),
-    (16.7, 17.8, "BELGIAN CHOCOLATE"),
-    (17.9, 19.7, "RASPBERRY CHEESECAKE CRUMBLE"),
+    (15.05, 16.55, "STRAWBERRY MATCHA DREAM"),
+    (16.6, 17.4, "BELGIAN CHOCOLATE TRIO"),
+    (17.4, 18.0, "ROYALE CHOCO POPS"),
+    (18.0, 19.7, "RASPBERRY CHEESECAKE CRUMBLE"),
 ]
 for n, (a, b, name) in enumerate(FLAV, 1):
     t0, t1 = src2out(a), src2out(b)
     ms = int((t1 - t0) * 1000)
     # gold accent bar wipes in, then counter + name slide up
     add(t0, t1, "Shape", f"{{\\pos(44,212)\\1c{GOLD}\\fscx0\\t(0,220,0.5,\\fscx100)\\fad(0,150)\\p1}}{rect(0,0,6,74)}", layer=3)
-    add(t0, t1, "Tag", f"{{\\move(64,214,64,206,0,220)\\fad(160,150)\\1c{GOLD}\\fs22}}{n:02d} / {len(FLAV):02d}")
-    add(t0 + 0.06, t1, "Tag", f"{{\\move(64,252,64,240,0,240)\\fad(180,150)\\fs40\\fsp2\\bord0\\shad2}}{name}")
+    add(t0, t1, "Tag", f"{{\\move(64,214,64,206,0,220)\\fad(160,150)\\1c{GOLD}\\fs22}}{n:02d} / 08")
+    add(t0 + 0.06, t1, "Tag", f"{{\\move(64,252,64,240,0,240)\\fad(180,150)\\fs36\\fsp2\\bord0\\shad2}}{name}")
 # early tour breathing-room tag
-add(src2out(6.2), src2out(9.6), "Tag", f"{{\\pos(44,96)\\fad(300,300)\\1a&H20&}}6 PERISA  ·  BUATAN TANGAN")
+add(src2out(6.2), src2out(9.6), "Tag", f"{{\\pos(44,96)\\fad(300,300)\\1a&H20&}}8 PERISA  ·  ALL-BUTTER")
 
 # ---------------- SUBTITLES (bottom) ----------------
 SUBS = [
@@ -118,13 +120,12 @@ for a, b, txt in SUBS:
     t0, t1 = src2out(a), src2out(b)
     add(t0, t1, "Sub", f"{{\\fad(90,110)\\move(360,{H-170},360,{H-175},0,140)\\an2}}{txt}")
 
-# ---------------- END CARD ----------------
-t_end0, _ = src2out(20.25), None
-add(t_end0, TOTAL, "Shape", f"{{\\pos(0,0)\\1c&H0B0A08&\\1a&HFF&\\t(0,600,\\1a&H50&)\\p1}}{rect(0,0,W,H)}", layer=5)
-add(t_end0 + 0.35, TOTAL, "Shape", f"{{\\pos(260,640)\\1c{GOLD}\\fscx0\\t(0,450,0.5,\\fscx100)\\p1}}{rect(0,0,200,3)}", layer=6)
-add(t_end0 + 0.25, TOTAL, "Big", f"{{\\an5\\pos(360,570)\\fs94\\fsp30\\alpha&HFF&\\t(0,700,0.5,\\fsp8\\alpha&H00&)}}TALHAH COOKIES", layer=6)
-add(t_end0 + 0.7, TOTAL, "Script", f"{{\\an5\\pos(360,715)\\fad(400,0)}}Pilih semua. Mestilah.", layer=6)
-add(t_end0 + 1.0, TOTAL, "Tag", f"{{\\an5\\pos(360,800)\\fad(400,0)\\fs22\\1c{CREAM}}}KOLEKSI COOKIES RAYA", layer=6)
+# ---------------- END CARD (logo overlaid by ffmpeg: see LOGO_* in plan) ----------------
+t_end0 = src2out(20.25)
+add(t_end0, TOTAL, "Shape", f"{{\\pos(0,0)\\1c&H0B0A08&\\1a&HFF&\\t(0,600,\\1a&H48&)\\p1}}{rect(0,0,W,H)}", layer=5)
+add(t_end0 + 0.7, TOTAL, "Shape", f"{{\\pos(260,790)\\1c{GOLD}\\fscx0\\t(0,450,0.5,\\fscx100)\\p1}}{rect(0,0,200,3)}", layer=6)
+add(t_end0 + 0.8, TOTAL, "Script", f"{{\\an5\\pos(360,860)\\fad(400,0)}}Pilih semua. Mestilah.", layer=6)
+add(t_end0 + 1.1, TOTAL, "Tag", f"{{\\an5\\pos(360,945)\\fad(400,0)\\fs24\\1c{GOLD}}}PRE-ORDER SEKARANG  ·  RAYA 2027", layer=6)
 
 if PREVIEW:
     add(0, TOTAL, "Tag", "{\\an9\\pos(690,40)\\fs20\\1a&H70&\\fsp4}PREVIEW", layer=10)
