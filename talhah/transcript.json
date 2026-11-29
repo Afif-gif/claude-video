@@ -1,0 +1,193 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.14,
+  "text": " Tidak mengapa, nanti saya akan cuba.",
+  "words": [
+   {
+    "w": " Tidak",
+    "s": 0.0,
+    "e": 0.6
+   },
+   {
+    "w": " mengapa,",
+    "s": 0.6,
+    "e": 0.8
+   },
+   {
+    "w": " nanti",
+    "s": 0.9,
+    "e": 0.98
+   },
+   {
+    "w": " saya",
+    "s": 0.98,
+    "e": 1.04
+   },
+   {
+    "w": " akan",
+    "s": 1.04,
+    "e": 1.12
+   },
+   {
+    "w": " cuba.",
+    "s": 1.12,
+    "e": 1.14
+   }
+  ]
+ },
+ {
+  "start": 9.84,
+  "end": 10.44,
+  "text": " Baiklah.",
+  "words": [
+   {
+    "w": " Baiklah.",
+    "s": 9.84,
+    "e": 10.44
+   }
+  ]
+ },
+ {
+  "start": 11.06,
+  "end": 11.66,
+  "text": " Baiklah.",
+  "words": [
+   {
+    "w": " Baiklah.",
+    "s": 11.06,
+    "e": 11.66
+   }
+  ]
+ },
+ {
+  "start": 12.04,
+  "end": 12.46,
+  "text": " Baiklah.",
+  "words": [
+   {
+    "w": " Baiklah.",
+    "s": 12.04,
+    "e": 12.46
+   }
+  ]
+ },
+ {
+  "start": 13.34,
+  "end": 14.12,
+  "text": " Mari kita berkongsi video.",
+  "words": [
+   {
+    "w": " Mari",
+    "s": 13.34,
+    "e": 13.64
+   },
+   {
+    "w": " kita",
+    "s": 13.64,
+    "e": 13.66
+   },
+   {
+    "w": " berkongsi",
+    "s": 13.66,
+    "e": 13.88
+   },
+   {
+    "w": " video.",
+    "s": 13.88,
+    "e": 14.12
+   }
+  ]
+ },
+ {
+  "start": 14.86,
+  "end": 16.54,
+  "text": " Saya tidak tahu apa yang saya mahu katakan.",
+  "words": [
+   {
+    "w": " Saya",
+    "s": 14.86,
+    "e": 15.46
+   },
+   {
+    "w": " tidak",
+    "s": 15.46,
+    "e": 15.78
+   },
+   {
+    "w": " tahu",
+    "s": 15.78,
+    "e": 15.86
+   },
+   {
+    "w": " apa",
+    "s": 15.86,
+    "e": 15.9
+   },
+   {
+    "w": " yang",
+    "s": 15.9,
+    "e": 16.08
+   },
+   {
+    "w": " saya",
+    "s": 16.08,
+    "e": 16.08
+   },
+   {
+    "w": " mahu",
+    "s": 16.08,
+    "e": 16.08
+   },
+   {
+    "w": " katakan.",
+    "s": 16.08,
+    "e": 16.54
+   }
+  ]
+ },
+ {
+  "start": 16.6,
+  "end": 17.98,
+  "text": " Saya mahu berkongsi semua, bukan?",
+  "words": [
+   {
+    "w": " Saya",
+    "s": 16.6,
+    "e": 16.72
+   },
+   {
+    "w": " mahu",
+    "s": 16.72,
+    "e": 17.16
+   },
+   {
+    "w": " berkongsi",
+    "s": 17.16,
+    "e": 17.52
+   },
+   {
+    "w": " semua,",
+    "s": 17.52,
+    "e": 17.78
+   },
+   {
+    "w": " bukan?",
+    "s": 17.84,
+    "e": 17.98
+   }
+  ]
+ },
+ {
+  "start": 19.56,
+  "end": 20.16,
+  "text": " Mestilah.",
+  "words": [
+   {
+    "w": " Mestilah.",
+    "s": 19.56,
+    "e": 20.16
+   }
+  ]
+ }
+]
