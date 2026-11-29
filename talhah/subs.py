@@ -55,9 +55,9 @@ h0, h1 = B["hook"]
 flash(0.0, 0.35)
 shade_top(0, h1 + 0.05, h=700, alpha="40", fi=0)
 add(0.05, h1, "Script", f"{{\\an5\\pos(360,250)\\fad(250,150)\\t(0,1800,\\fsp3)}}Talhah Cookies")
-pop(0.12, h1, "Big", "KUIH RAYA", 360, 360)
-pop(0.42, h1, "Big", "PALING GERAM", 360, 470, extra="\\fs92")
-pop(0.72, h1, "Big", f"{{\\1c{GOLD}}}TAHUN NI?", 360, 585, extra="\\fs110")
+pop(0.12, h1, "Big", "MENU KUIH RAYA", 360, 355, extra="\\fs96")
+pop(0.42, h1, "Big", "YANG DITUNGGU-TUNGGU", 360, 455, extra="\\fs72")
+pop(0.72, h1, "Big", f"{{\\1c{GOLD}}}2027", 360, 575, extra="\\fs130")
 flash(h1, 0.16, "30")
 
 # ---------------- INTRO ----------------
