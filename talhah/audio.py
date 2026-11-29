@@ -112,7 +112,8 @@ dia *= 1.6 / (np.abs(dia).max() + 1e-9) * 0.5
 # duck music under dialogue
 envd = np.convolve(np.abs(dia), np.ones(SR // 10) / (SR // 10), "same")
 duck = 1 - 0.45 * np.clip(envd / (envd.max() * 0.25 + 1e-9), 0, 1)
-mix = 0.55 * mus + 0.8 * sfx  # background chatter removed at client request
+# client supplied song replaces the synth bed: export SFX stem only, song is mixed in ffmpeg (see mix_song)
+mix = 0.8 * sfx if len(sys.argv) > 3 and sys.argv[3] == '--sfx-only' else 0.55 * mus + 0.8 * sfx
 mix = np.tanh(mix * 1.1) * 0.9
 mix = mix[: int(TOTAL * SR)]
 st = (np.stack([mix, mix], 1) * 32767).astype(np.int16)
